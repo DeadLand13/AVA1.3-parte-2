@@ -1,0 +1,212 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #FFD700;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header img {
+  width: 120px;
+}
+
+
+.cardvid {
+  margin-top: 20px;
+  display: flex;
+    margin-bottom: 20px;
+    width: 100%;
+    justify-content: center;
+   height: 100%;
+    padding: 20px;
+    background-color: rgb(43, 43, 43);
+    border-radius: 10px;
+}
+
+.col-md-41{
+    width: 100%;
+    align-items: center;
+   
+    height: 40%;
+    padding: 10px;
+}
+.col-md-42{
+    width:50%;
+   height: 50%;
+    padding: 10px;
+}
+.col-md-43{
+    width: 50%;
+    
+    padding: 10px;
+}
+
+.slogan {
+  font-style: italic;
+  margin-top: 10px;
+}
+
+.footer-loaded .footer {
+    position: absolute;
+    bottom: 30px;
+}
+.footer {
+font-size: 1rem;
+    padding: 40px 0;
+    background-color: #ededed;
+    padding: 40px 0;
+    overflow: hidden;
+    float: left;
+    width: 100%;
+    background-color: rgba(249, 240, 232, 1);
+    color: rgba(0, 0, 0, 1);
+}
+
+.container:before, .container::after {
+    display: table;
+    clear: both;
+    content: ' ';
+}
+
+section {
+  padding: 40px 20px;
+  border-bottom: 1px solid #444;
+}
+
+h2 {
+  color: #FFD700;
+  margin-bottom: 20px;
+}
+
+.equipe {
+  display: flex;
+  gap: 40px;
+}
+
+.membro img {
+  width: 150px;
+  border-radius: 8px;
+}
+
+.servico {
+  margin-bottom: 40px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #111;
+}
+.boom-button {
+  background-color: #8B4513;
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.boom-button:hover {
+  background-color: #A0522D;
+}
+
+.colsobre{
+     width: 100%;
+        margin-right: 20px;
+        border-right: 2px solid #8B4513;
+        padding-right: 20px;
+        text-align-last: center;
+        box-sizing: border-box;
+
+}
+.colcontato{
+     width: 100%;
+        margin-left: 20px;
+        padding-left: 20px;
+        box-sizing: border-box;
+        text-align-last: center;
+}
+
+.social-list a {
+  margin-right: 10px;
+  font-size: 1.2rem;
+  color: #000;
+}
+
+.social-list a:hover {
+  color: #818181;
+}
+.rodapes{
+    background-color: #595959;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.navbar-custom {
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.navbar-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-list li a {
+  color: #FFD700;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.navbar-list li a:hover {
+  color: #fff;
+}
+
+.navbar-list li a.disabled {
+  color: #888;
+  pointer-events: none;
+  cursor: default;
+}
+.card-img-top {
+   
+  display: none;
+  height: 0;
+}
+/* Cards mais elegantes */
+.card {
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+/* Títulos */
+h2 {
+  font-family: 'Georgia', serif;
+  color: #f8f9fa;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+
+/* Botões personalizados */
+.btn-primary {
+  background-color: #0066cc;
+  border: none;
+}
+.btn-success {
+  background-color: #28a745;
+  border: none;
+}
